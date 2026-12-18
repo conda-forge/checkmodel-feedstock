@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.0"
+  version: "1.0.0"
 
 package:
   name: checkmodel
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/checkmodel/checkmodel-${{ version }}.tar.gz
-  sha256: c50122857f48c952c0a1b5cdf78c9f4fbb16ca4361558b6b53076adb3c1873ef
+  sha256: 3ec4b98e45a1ba469a76d7e759902cd4a97a04b779fd62b82fff722cf3d2a3e4
 
 build:
   noarch: python
